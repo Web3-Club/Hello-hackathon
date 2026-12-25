@@ -214,6 +214,7 @@ A：理论上是这样的 包括很多黑客松的规定是只能在黑客松期
 ## 黑客松活动网站
 - [DevPost](https://devpost.com/)
 - [dorahacks](https://dorahacks.io/zh)
+- [黑客松日历](https://hackathon.51winwin.com/)：免费中文赛事目录，按国内、全球线上及主题筛选，分别标注报名与作品提交截止，保留官方报名入口，浏览无需注册（[GitHub 源码](https://github.com/jordanxjason08-ironman/Hackathon)）。
 
 
 <br>
